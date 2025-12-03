@@ -1,8 +1,6 @@
 # buddy-boss-media-admin
 Admin tool to view all BuddyBoss media (photos, videos, and documents) uploaded to their respective folders, showing where they are linked and who uploaded them.
 
-Admin tool to view all BuddyBoss media (photos, videos, and documents) uploaded to their respective folders, showing where they are linked and who uploaded them.
-
 == Description ==
 
 BuddyBoss Media Admin is a WordPress admin plugin that provides administrators with a comprehensive view of all BuddyBoss media stored in the `wp-content/uploads/` folder (bb_medias, bb_videos, and bb_documents folders).
