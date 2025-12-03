@@ -1,0 +1,54 @@
+/**
+ * Admin styles for BuddyBoss Media Admin.
+ *
+ * @package BB_Media_Admin
+ * @since 1.0.0
+ */
+
+.bb-media-admin-stats {
+	margin: 20px 0;
+	padding: 15px;
+	background: #fff;
+	border: 1px solid #ccd0d4;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+.bb-media-admin-stats p {
+	margin: 0;
+	font-size: 14px;
+}
+
+.bb-media-not-linked {
+	color: #999;
+	font-style: italic;
+}
+
+.wp-list-table .column-title {
+	width: 20%;
+}
+
+.wp-list-table .column-media_type {
+	width: 10%;
+	min-width: 80px;
+}
+
+.wp-list-table .column-uploader {
+	width: 12%;
+}
+
+.wp-list-table .column-linked_to {
+	width: 18%;
+}
+
+.wp-list-table .column-post_type {
+	width: 12%;
+}
+
+.wp-list-table .column-date {
+	width: 13%;
+}
+
+.wp-list-table .column-file_size {
+	width: 10%;
+}
+
